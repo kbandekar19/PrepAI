@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Streamlit upload temp files
+tmp_resume.pdf
+tmp_resume.txt
+
+# Database
+insights.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
